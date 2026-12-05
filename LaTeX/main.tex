@@ -1,0 +1,66 @@
+\documentclass[12pt, a4paper]{article}
+
+% --- Základní nastavení češtiny pro výchozí Overleaf (pdfLaTeX) ---
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[czech]{babel}
+\usepackage{lmodern}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{xcolor}
+
+% --- Údaje pro hlavičku dokumentu ---
+\title{Základy použití LaTeX}
+\author{Tomáš Klaus}
+\date{\today}
+
+\begin{document}
+
+% 1. Vykreslí nadpis, autora a datum
+\maketitle
+
+% 2. Vykreslí automatický obsah (vyžaduje 2x kliknout na Recompile)
+\vspace{3cm}
+\textcolor{blue}{\tableofcontents}
+
+\newpage % Zalomení stránky, aby obsah zůstal pěkně na začátku
+
+% --- ZAČÁTEK OBSAHU DOKUMENTU ---
+
+\section{Základy syntaxe}
+LaTeX funguje jinak než běžné textové editory (např. Word). Text píšete jako prostý zdrojový kód a jeho vzhled řídíte pomocí příkazů.
+
+\begin{itemize}
+    \item \textbf{Příkazy:} Začínají zpětným lomítkem, například \verb|\section{Název}|.
+    \item \textbf{Složené závorky:} Určují, na jaký text se příkaz použije (např. \verb|\textbf{tučný text}|).
+    \item \textbf{Komentáře:} Vše za znakem procenta (\verb|%|) se při tvorbě PDF ignoruje.
+    \item \textbf{Odstavce:} Nový odstavec vytvoříte vynecháním jednoho prázdného řádku v kódu.
+\end{itemize}
+
+\section{Základní příkazy}
+Pro běžný dvoustránkový dokument si vystačíte s několika málo příkazy:
+
+\begin{table}[h]
+\centering
+\begin{tabular}{|l|l|}
+\hline
+\textbf{Příkaz v kódu} & \textbf{Co udělá ve výsledném PDF} \\ \hline
+\verb|\section{...}| & Vytvoří číslovanou kapitolu a přidá ji do obsahu \\ \hline
+\verb|\subsection{...}| & Vytvoří podkapitolu \\ \hline
+\verb|\textbf{...}| & Zvýrazní text \textbf{tučně} \\ \hline
+\verb|\textit{...}| & Zvýrazní text \textit{kurzívou} \\ \hline
+\verb|\newpage| & Ukončí aktuální stránku a začne novou \\ \hline
+\end{tabular}
+\end{table}
+
+\newpage % Přechod na druhou stránku
+
+\section{Hlavní výhody systému LaTeX}
+Proč se vyplatí používat LaTeX místo klasických kancelářských programů?
+
+\subsection{Profesionální typografie a automatizace}
+LaTeX sám hlídá správné dělení slov, mezery i rozložení prvků na stránce. Jakmile přidáte novou kapitolu pomocí \verb|\section|, automaticky se přečíslují všechny následující sekce a aktualizuje se i samotný obsah na začátku dokumentu.
+
+\subsection{Stabilita u delších dokumentů}
+Zatímco u běžných editorů se při vložení obrázku nebo tabulky často rozhodí formátování celého souboru, v LaTeXu drží struktura pevně pohromadě. Navíc je naprostým standardem pro psaní matematických vzorců (např. $E = mc^2$) a odborných či závěrečných prací.
+
+\end{document}
