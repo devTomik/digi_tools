@@ -4,6 +4,10 @@
 - tex obsahuje stranku vysazenou specialním softwarem a zkompilovanou do pdf
 - tex používáme pro maximální možnou přenosnost mezi zařízeními a k tisku
 
+#### Powershell
+- složka obsahuje jpeg obrázek se zápisem a použitím funkce
+- soubor md je krátký a výstižný text který vystihuje funkci Powershellu   
+
 #### excel
 - obsahuje soubor ods
 - to je výsledek OpenLibre Calc
